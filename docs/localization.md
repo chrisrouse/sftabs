@@ -76,9 +76,6 @@ this branch; 125 were added with the v2 popup and translated alongside it.
 finished — particularly anywhere our wording sits next to Salesforce's own
 localized UI.
 
-`node scripts/json-to-csv.js` regenerates `_locales/messages.csv` for handing to
-translators.
-
 ## Known inconsistency
 
 German uses `Registerkarte` for 125 newer keys but plain `Tab` in 69 older ones.

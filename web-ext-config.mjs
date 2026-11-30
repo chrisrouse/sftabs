@@ -69,10 +69,8 @@ export default {
     // Kept in version control, not shipped. Each was going into the package
     // for want of a line here; between them they were about a tenth of it.
 
-    // The translation round-trip: npm run i18n:export writes this, i18n:build
-    // reads it back into the three messages.json. Working file, not a runtime
-    // one, and the largest single thing that was shipping by mistake.
-    '_locales/messages.csv',
+    // Drive shortcut to the old translation sheet. Translations now live only
+    // in the messages.json files; this stays on disk, so keep it out.
     '_locales/messages.gsheet',
 
     // Vendored SLDS source. The extension inlines these paths into its own
